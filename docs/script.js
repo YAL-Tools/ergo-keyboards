@@ -3120,12 +3120,17 @@ RowStagTable.prototype = $extend(KeyboardTable.prototype,{
 				return q.extraRowKeys;
 			}
 		}),type_row_ExtraRowKeys);
+		mkeys.shortName = "M+";
+		mkeys.valueSep = " ";
 		mkeys.columnCount = 2;
+		mkeys.shortLabels.set(type_row_ExtraRowKeys.None,"—");
 		mkeys.shortLabels.set(type_row_ExtraRowKeys.ExtraB,"B");
 		mkeys.shortLabels.set(type_row_ExtraRowKeys.ExtraY,"Y");
+		mkeys.shortLabels.set(type_row_ExtraRowKeys.Extra6,"6");
 		mkeys.shortLabels.set(type_row_ExtraRowKeys.Other,"+");
 		mkeys.filterLabels.set(type_row_ExtraRowKeys.ExtraB,"Second B");
 		mkeys.filterLabels.set(type_row_ExtraRowKeys.ExtraY,"Second Y");
+		mkeys.filterLabels.set(type_row_ExtraRowKeys.Extra6,"Second 6");
 		mkeys.filterLabels.set(type_row_ExtraRowKeys.Other,"Other");
 		addHidden(mkeys);
 		var thumbKeys = new table_number_IntRangeColumn("Thumb keys",new table_FancyField("thumbKeys",function(q,wantSet,setValue) {
@@ -6822,6 +6827,7 @@ var table_tag_TagLikeColumnBase = function(name,field) {
 	this.isMulti = false;
 	this.filterCheckboxes = [];
 	this.filterTags = [];
+	this.valueSep = ", ";
 	this.columnCount = 1;
 	this.defaultValue = null;
 	table_FancyColumn.call(this,name);
@@ -6833,6 +6839,7 @@ table_tag_TagLikeColumnBase.prototype = $extend(table_FancyColumn.prototype,{
 	field: null
 	,defaultValue: null
 	,columnCount: null
+	,valueSep: null
 	,getId: function() {
 		return this.field.name;
 	}
@@ -7519,7 +7526,8 @@ table_tag_TagLikeListColumnTools.buildValue = function(column,out,item) {
 		var i = _g_key;
 		var tag = _g_value;
 		if(i > 0) {
-			out.appendChild(window.document.createTextNode(", "));
+			var text = column.valueSep;
+			out.appendChild(window.document.createTextNode(text));
 		}
 		var span = tools_HtmlTools.appendElTextNode(out,"span",column.getShortLabel(tag));
 		var notes = [column.getShortNotes(item,tag)];

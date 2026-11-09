@@ -8562,7 +8562,7 @@ window.keyboardData = [
 	"source": "https://github.com/Feeflak/translator-keeb",
 	"buildGuide": "https://www.youtube.com/watch?v=Ng-JrAY0m8s"
 },
-"2026-09-30"
+"2026-11-09"
 ];
 window.keyboardTODOs = `
 More Maltron keyboards
@@ -8764,7 +8764,9 @@ a bunch of keyboards https://github.com/MakerJake01/MakerJakes-keyboards
 44s https://github.com/juncho26/LP44_Split
 54s https://github.com/Hanthebot/silakka54-HE https://www.reddit.com/r/ErgoMechKeyboards/comments/1vltval/silakka54he_cantorhe_yet_another_hall_effect/
 42s https://github.com/Hanthebot/cantor-HE https://www.reddit.com/r/ErgoMechKeyboards/comments/1vltval/silakka54he_cantorhe_yet_another_hall_effect/
-`;
+54s https://github.com/shoedler/ezy54
+50s https://github.com/shoedler/effiddy/
+`; // /todos
 
 /* Other TODOs
 https://cocotkeebs.com/en

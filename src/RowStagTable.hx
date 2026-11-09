@@ -189,12 +189,17 @@ class RowStagTable extends KeyboardTable<RowStagKeyboard> {
 		addHidden(bksp);
 		
 		var mkeys = new TagListColumn("Extra keys in the middle", mgf(kb.extraRowKeys), ExtraRowKeys);
+		mkeys.shortName = "M+";
+		mkeys.valueSep = " ";
 		mkeys.columnCount = 2;
+		mkeys.shortLabels[ExtraRowKeys.None] = "—";
 		mkeys.shortLabels[ExtraRowKeys.ExtraB] = "B";
 		mkeys.shortLabels[ExtraRowKeys.ExtraY] = "Y";
+		mkeys.shortLabels[ExtraRowKeys.Extra6] = "6";
 		mkeys.shortLabels[ExtraRowKeys.Other] = "+";
 		mkeys.filterLabels[ExtraRowKeys.ExtraB] = "Second B";
 		mkeys.filterLabels[ExtraRowKeys.ExtraY] = "Second Y";
+		mkeys.filterLabels[ExtraRowKeys.Extra6] = "Second 6";
 		mkeys.filterLabels[ExtraRowKeys.Other] = "Other";
 		addHidden(mkeys);
 		

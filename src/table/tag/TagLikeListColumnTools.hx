@@ -55,7 +55,7 @@ class TagLikeListColumnTools {
 			return;
 		}
 		for (i => tag in tags) {
-			if (i > 0) out.appendTextNode(", ");
+			if (i > 0) out.appendTextNode(column.valueSep);
 			var span = out.appendElTextNode("span", column.getShortLabel(tag));
 			var notes = column.getShortNotes(item, tag);
 			if (notes != null) {

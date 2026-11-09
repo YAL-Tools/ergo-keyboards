@@ -18,6 +18,7 @@ abstract class TagLikeColumnBase<T, VT, FT> extends FancyColumn<T> {
 	public var field:FancyField<T, FT>;
 	public var defaultValue:FT = null;
 	public var columnCount = 1;
+	public var valueSep = ", ";
 	
 	override public function getId():String {
 		return field.name;

@@ -168,6 +168,7 @@ window.rowStagData = [
 	"rshift": "LeftCut",
 	"enter": "ANSI",
 	"space": "SplitDistinctFn",
+	"extraRowKeys": ["ExtraB"],
 	"thumbKeys": 1,
 	"leftMods": 3,
 	"rightMods": 2,
@@ -213,6 +214,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "SplitDistinctFn",
 	"backspace": "Short",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 4,
 	"rightMods": 3,
 	"navCluster": "Inline",
@@ -323,6 +325,7 @@ window.rowStagData = [
 	"leftMods": 4,
 	"rightMods": 2,
 	"navCluster": "Arrows",
+	"extraRowKeys": ["ExtraB"],
 	"hotswap": [
 		"No",
 		"Yes"
@@ -350,6 +353,8 @@ window.rowStagData = [
 	"rshift": "RightCut",
 	"enter": "ANSI",
 	"space": "SplitDistinctFn",
+	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 4,
 	"rightMods": 3,
 	"navCluster": "Inline",
@@ -382,6 +387,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "SplitDistinct",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"thumbKeys": 2,
 	"leftMods": {
 		"min": 3,
@@ -444,6 +450,7 @@ window.rowStagData = [
 	"rshift": "RightCut",
 	"space": "SplitDistinct",
 	"backspace": "Short",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 1,
 	"rightMods": 1,
 	"enter": "Mini",
@@ -477,6 +484,7 @@ window.rowStagData = [
 	],
 	"space": "SplitDistinct",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 3,
 	"rightMods": 1,
 	"navCluster": [
@@ -518,6 +526,7 @@ window.rowStagData = [
 		"Wide",
 		"Short"
 	],
+	"extraRowKeys": ["ExtraB"],
 	"thumbKeys": 3,
 	"leftMods": 4,
 	"rightMods": 3,
@@ -648,6 +657,7 @@ window.rowStagData = [
 	"rshift": "RightCut",
 	"enter": "ANSI",
 	"space": "SplitDistinctFn",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 3,
 	"rightMods": 3,
 	"hotswap": "No",
@@ -676,6 +686,7 @@ window.rowStagData = [
 	"enter": "Mini",
 	"space": "Multi",
 	"backspace": "Short",
+	"extraRowKeys": ["ExtraB"],
 	"thumbKeys": 4,
 	"leftMods": 2,
 	"rightMods": 2,
@@ -702,6 +713,7 @@ window.rowStagData = [
 	"rshift": "RightCut",
 	"enter": "ANSI",
 	"space": "SplitDistinct",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 4,
 	"rightMods": 4,
 	"navCluster": "Inline",
@@ -737,6 +749,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "Split",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 4,
 	"rightMods": 3,
 	"navCluster": "Arrows",
@@ -1002,6 +1015,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "SplitDistinctFn",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 4,
 	"rightMods": 3,
 	"navCluster": "Inline",
@@ -1030,6 +1044,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "SplitDistinctFn",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"leftMods": 3,
 	"rightMods": 3,
 	"navCluster": "Inline",
@@ -1140,6 +1155,7 @@ window.rowStagData = [
 	"enter": ["ANSI", "ISO"],
 	"space": "Multi",
 	"backspace": ["Wide", "Split"],
+	"extraRowKeys": ["Extra6", "ExtraY", "ExtraB", "Other"],
 	"thumbKeys": 2,
 	"leftMods": {"min": 4, "max": 5},
 	"rightMods": {"min": 4, "max": 5},
@@ -1214,6 +1230,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "SplitDistinct",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"fnPos": "LeftMost",
 	"leftMods": 4,
 	"rightMods": 3,
@@ -1270,6 +1287,7 @@ window.rowStagData = [
 	"enter": "Mini",
 	"space": "Multi",
 	"backspace": "Short",
+	"extraRowKeys": ["ExtraB"],
 	"thumbKeys": 3,
 	"leftMods": 5,
 	"rightMods": 3,
@@ -1329,6 +1347,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "Multi",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraY", "Extra6", "Other"],
 	"thumbKeys": 6,
 	"leftMods": 5,
 	"rightMods": 5,
@@ -1379,6 +1398,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "Multi",
 	"backspace": "Wide",
+	"extraRowKeys": ["Extra6", "ExtraY", "ExtraB", "Other"],
 	"thumbKeys": 2,
 	"leftMods": 4,
 	"rightMods": 6,
@@ -1486,7 +1506,7 @@ window.rowStagData = [
 	"rshift": "Normal",
 	"space": "Multi",
 	"backspace": "Wide",
-	"extraRowKeys": ["ExtraB", "Extra6"],
+	"extraRowKeys": ["Extra6", "ExtraB"],
 	"leftMods": 4,
 	"rightMods": 3,
 	"navCluster": "Arrows",
@@ -2066,6 +2086,7 @@ window.rowStagData = [
 	"enter": "ANSI",
 	"space": "SplitDistinct",
 	"backspace": "Wide",
+	"extraRowKeys": ["ExtraB"],
 	"thumbKeys": 1,
 	"leftMods": 4,
 	"rightMods": 4,
@@ -2183,7 +2204,7 @@ window.rowStagData = [
 	"caseType": "Included",
 	"prebuilt": "https://cloudnineergo.com/products/cloud-nine-c989m-ergonomic-keyboard",
 },
-"2026-09-27"
+"2026-11-09"
 ];
 window.rowStagTODOs = `
 65%u Akko ACR Pro Alice Plus
@@ -2236,6 +2257,9 @@ Keychron Q13, Q14, Q10, V10, Q8
 60% https://github.com/yuburoll/ilwol
 60% https://github.com/yuburoll/phalwol
 45% https://github.com/theb0b12/caeseura
+60% https://github.com/yuburoll/DASIC
+75% https://pandakb.com/shop/keyboard-kit/balice80-qmk-split-keyboard/
+65% https://pandakb.com/shop/keyboard-kit/offsetkey-70-split-mechanical-keyboard-zmk/
 `
 /* TODO
 ali keyboards
