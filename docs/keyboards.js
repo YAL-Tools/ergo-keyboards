@@ -8562,7 +8562,38 @@ window.keyboardData = [
 	"source": "https://github.com/Feeflak/translator-keeb",
 	"buildGuide": "https://www.youtube.com/watch?v=Ng-JrAY0m8s"
 },
-"2026-11-09"
+{
+	"name": "Tofu Dactyl v2",
+	"img": ["tofu-dactyl-1.webp", "tofu-dactyl-2.webp"],
+	"notes": "A 3d-printed, 56-keys, handwired split keyboard design with a minimal concave keywell shape.",
+	"shape": ["Split", "Keywell"],
+	"stagger": "Column",
+	"connection": "Wired",
+	"keys": 56,
+	"rows": {"min": 4, "max": 5},
+	"cols": 6,
+	"thumbKeys": 3,
+	"numpad": "None",
+	"splay": "Yes",
+	"hotswap": ["Unspecified", "Special"],
+	"switchProfile": ["Choc", "ChocV2"],
+	"keySpacing": "MX",
+	"encoders": {"min": 0, "max": 2},
+	"encoderType": "Knob",
+	"displays": {"min": 0, "max": 2},
+	"lighting": "None",
+	"firmware": "QMK",
+	"software": "Vial",
+	"assembly": "Handwired",
+	"ctlCount": 2,
+	"ctlFootprint": "Pro Micro",
+	"ctlName": "RP2040",
+	"wristPads": ["Integrated", "Detachable"],
+	"tenting": ["Legs", "Mount"],
+	"caseType": "Included",
+	"source": "https://github.com/yanos626/tofu_dactyl"
+},
+"2026-12-07"
 ];
 window.keyboardTODOs = `
 More Maltron keyboards
