@@ -8593,7 +8593,44 @@ window.keyboardData = [
 	"caseType": "Included",
 	"source": "https://github.com/yanos626/tofu_dactyl"
 },
-"2026-12-07"
+{
+	"name": "Oso",
+	"img": [
+		"renbro-oso.webp",
+	],
+	"shape": "Split",
+	"stagger": "Column",
+	"connection": ["Wired", "Bluetooth", "WiredHalf"],
+	"keys": 58,
+	"rows": 4,
+	"cols": 6,
+	"thumbKeys": 5,
+	"navCluster": "None",
+	"numpad": "None",
+	"pinkyStagger": 0.82,
+	"splay": "Yes",
+	"hotswap": "Yes",
+	"switchProfile": "Choc",
+	"keySpacing": "Choc",
+	"dpads": {"min": 0, "max": 2},
+	"pushButtons": {"min": 0, "max": 4},
+	"displays": {"min": 0, "max": 2},
+	"lighting": "None",
+	"firmware": ["QMK", "ZMK"],
+	"software": "Vial",
+	"assembly": "PCB",
+	"ctlCount": 2,
+	"ctlFootprint": "Pro Micro",
+	"ctlPinCount": 24,
+	"ctlName": ["RP2040", "nRF52840"],
+	"wristPads": "Detachable",
+	"tenting": ["None", "Fixed"],
+	"caseType": "Included",
+	"source": "https://github.com/Renbro/oso-keyboard",
+	"buildGuide": "https://github.com/Renbro/oso-keyboard/blob/main/BUILD_GUIDE.md",
+	"layoutRef": "https://github.com/Renbro/oso-keyboard/tree/main/models/cases/switch_test_top"
+},
+"2026-12-18"
 ];
 window.keyboardTODOs = `
 More Maltron keyboards
